@@ -1,16 +1,40 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-    <title>Canvas HTML5</title>
-    <style>
-        #myCan{
-            border: 4px solid black;
-        }
-    </style>
-    </head>
-    <body>
-    <canvas id="myCan" width="1480" height="714"></canvas>
-        <script src='script.js'></script>
-    </body>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bouncing ball playground</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="physics.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">CANVAS PLAYGROUND</p>
+      <h1>Bouncing ball</h1>
+      <p>Adjust the ball's size and speed, or pause the animation to take a closer look.</p>
+    </header>
+    <section class="stage" aria-label="Animation">
+      <canvas id="canvas" width="960" height="480" aria-label="A ball bouncing around a rectangular canvas">
+        Your browser does not support canvas.
+      </canvas>
+    </section>
+    <section class="controls" aria-label="Animation controls">
+      <div class="field">
+        <label for="speed">Speed <output id="speed-value" for="speed">260</output> px/s</label>
+        <input id="speed" type="range" min="50" max="600" step="10" value="260">
+      </div>
+      <div class="field">
+        <label for="radius">Radius <output id="radius-value" for="radius">30</output> px</label>
+        <input id="radius" type="range" min="10" max="80" step="1" value="30">
+      </div>
+      <div class="actions">
+        <button id="toggle" type="button">Pause</button>
+        <button id="reset" type="button">Reset position</button>
+      </div>
+    </section>
+    <p class="hint">The ball changes color when it hits an edge. Reset keeps your selected speed and radius.</p>
+  </main>
+</body>
 </html>
