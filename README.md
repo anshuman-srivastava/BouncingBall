@@ -2,6 +2,8 @@
 
 An interactive HTML canvas demo for exploring animation and collisions.
 
+**[Play online](https://anshuman-srivastava.github.io/BouncingBall/)**
+
 ## Run locally
 
 Open `index.html` in a modern browser; no server or installation is required. Adjust speed and radius, pause or resume, and reset the ball's position. The ball changes color when it reaches an edge. Reset preserves the selected settings.
