@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f3f5fa; color: #202b42; font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 1040px; margin: auto; padding: 48px 24px; }
+h1 { margin: 0; font-size: clamp(2.2rem, 5vw, 3.2rem); }
+header > p:last-child { color: #4f5f75; }
+.eyebrow { color: #465fbd; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; }
+.stage { overflow: hidden; border: 1px solid #d5ddec; border-radius: 12px; background: white; }
+canvas { display: block; width: 100%; height: auto; }
+.controls { display: flex; flex-wrap: wrap; align-items: end; gap: 24px; margin-top: 20px; padding: 20px; background: white; border: 1px solid #d5ddec; border-radius: 12px; }
+.field { flex: 1 1 180px; }
+label { display: block; font-weight: 600; }
+input { width: 100%; accent-color: #4768d1; }
+.actions { display: flex; gap: 8px; }
+button { padding: 8px 14px; color: #203d96; background: #eef2ff; border: 1px solid #bacaf8; border-radius: 6px; font: inherit; cursor: pointer; }
+button:focus-visible, input:focus-visible { outline: 3px solid #506fe1; outline-offset: 3px; }
+.hint { color: #58677b; }
+@media (max-width: 600px) { main { padding: 28px 16px; } .controls { gap: 16px; } }
